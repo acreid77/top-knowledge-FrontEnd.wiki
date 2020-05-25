@@ -1,1 +1,6 @@
-asdf
+* Short description of the project - [[Home]]
+* Project architecture and technologies - [[Architecture]]
+* Hosting, cloud services, deployment - [[Infrastructure]] 
+* High-level work plan - [[Project]]
+* All the requirements and use cases - [[Requirements]]
+* Workforce needed to deliver product - [[Team]]
