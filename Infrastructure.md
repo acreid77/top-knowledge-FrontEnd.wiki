@@ -14,8 +14,9 @@ Node.js and React/Next.js applications will be hosted on [Heroku](https://www.he
 ## MongoDB
 We will use [MongoDB atlas](https://www.mongodb.com/cloud/atlas) to host MongoDB database.
 * MVP atlas will be free. 
-* For some millions of data entries it will cost around 570$ per month. We will choose GCP as cloud service provider, us-east1 as a region, 1,7 GB RAM and 80 GB storage.    
+* For some millions of data entries it will cost around 115$ per month. We will choose GCP as cloud service provider, us-east1 as a region, 1,7 GB RAM and 80 GB storage.    
 80GB will be more than enough to store all the MongoDB 'collections' and 'documents'.  
+
 ![atlas_pricing](https://i.imgur.com/ahysTHv.png)
   
 ## AWS S3
