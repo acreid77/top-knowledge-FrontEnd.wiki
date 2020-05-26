@@ -15,12 +15,13 @@ Node.js and React/Next.js applications will be hosted on [Heroku](https://www.he
 We will use [MongoDB atlas](https://www.mongodb.com/cloud/atlas) to host MongoDB database.
 * MVP atlas will be free. 
 * For some millions of data entries it will cost around 570$ per month. We will choose GCP as cloud service provider, us-east1 as a region, 1,7 GB RAM and 80 GB storage.    
-80GB will be more than enough to store all the MongoDB 'collections' and 'documents'.
+80GB will be more than enough to store all the MongoDB 'collections' and 'documents'.  
 ![atlas_pricing](https://i.imgur.com/ahysTHv.png)
   
 ## AWS S3
 * [AWS S3](https://aws.amazon.com/s3) will be completely free on day one.  
-* For one million users if we estimate monthly image/video transfer to 30000 GB and total storage to 10 TB monthly pricing should be around 2900$.
+* For some millions of data entries if we estimate monthly image transfer to 20000 GB and total storage to 500 GB monthly pricing should be around 2900$.  
+500 GB of storage will give us possibility to store 2.5 millions of data entries with a picture of size - 200 kb.
 * Transfer pricing  
 ![transfer_pricing](https://i.imgur.com/1MrIU9s.png)
 * Storage pricing  
