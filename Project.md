@@ -8,6 +8,22 @@
 * Add any missing endpoints that was needed in front-end (8 hours)
 * Unit and integration testing (8 hours)
 
+### Data entry, search. (40 hours)
+* Create data entry create/edit/delete/read endpoints. (12 hours)
+* Create entries search endpoint with sorting, filtering and other features. (20 hours)
+* Unit and integration testing (8 hours)
+
+### Data entries lists. (48 hours)
+* Endpoint for featured items and latest advertised events. (8 hours)
+* Endpoints for Favorites, Read Later, custom playlists. Support pagination. (24 hours) 
+* Endpoint for suggested content list with pagination. (8 hours)
+* Unit and E2E testing (8 hours)
+
+### Events, Blogs, Comments, Rating (32 hours)
+* Create/edit/delete/read endpoints for events and blogs. (12 hours)
+* Notification system for events. (12 hours)
+* Unit and E2E testing (8 hours)
+
 ## Front-end
 ### Register, Login, Profile page and User related features. (68 hours)
 * Set up Next.js React project with Redux, Notistack, React router, secured pages, navbar, custom styling. (8 hours)
