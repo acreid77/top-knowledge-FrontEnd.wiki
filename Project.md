@@ -17,6 +17,26 @@
 * Profile page user info component, profile edit. (16 hours)
 * Unit and E2E testing, setting up Cypress (12 hours)
 
+### Data entry, search. (70 hours)
+* Create data entry page. (12 hours)
+* Data entry page.(12 hours) 
+* Create generic search component and integrate in login and profile pages. (4 hours)
+* Search page (30 hours)
+* Unit and E2E testing (12 hours)
+
+### Data entries lists. (38 hours)
+* Login page featured items and latest advertised events component. (8 hours)
+* Favorites, Read Later, custom playlist components for profile page. List should be implemented with pagination and infinite scroll. (16 hours) 
+* Suggested content list with pagination and infinite scroll. (6 hours)
+* Unit and E2E testing (8 hours)
+
+### Events, Blogs, Comments, Rating (68 hours)
+* Create event and blog pages. (8 hours)
+* Event and blog pages. (8 hours) 
+* Suggested content list with pagination and infinite scroll. (16 hours)
+* Notification system for events()
+* Unit and E2E testing (12 hours)
+
 ## Mobile application
 ### Register, Login, Profile page and User related features. (68 hours)
 * Set up React Native project with Redux, navigation, burger menu, custom styling. (8 hours)
