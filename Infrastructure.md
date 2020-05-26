@@ -20,7 +20,7 @@ We will use [MongoDB atlas](https://www.mongodb.com/cloud/atlas) to host MongoDB
   
 ## AWS S3
 * [AWS S3](https://aws.amazon.com/s3) will be completely free on day one.  
-* For some millions of data entries if we estimate monthly image transfer to 20000 GB and total storage to 500 GB monthly pricing should be around 2900$.  
+* For some millions of data entries if we estimate monthly image transfer to 20000 GB and total storage to 500 GB monthly pricing should be around 1800$.  
 500 GB of storage will give us possibility to store 2.5 millions of data entries with a picture of size - 200 kb.
 * Transfer pricing  
 ![transfer_pricing](https://i.imgur.com/JhQcm1d.png)
