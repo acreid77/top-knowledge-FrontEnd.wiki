@@ -1,6 +1,6 @@
 ## Tech stack
 
-The project will be implemented on MERN stack - [MongoDB](https://www.mongodb.com/), [Express.js](https://expressjs.com/), [React](https://reactjs.org/), [Node.js](https://nodejs.org/en/). 
+The project will be implemented on MERN stack - [MySQL](https://www.mysql.com/) or [PostgreSQL](https://www.postgresql.org/), [Express.js](https://expressjs.com/), [React](https://reactjs.org/), [Node.js](https://nodejs.org/en/). 
 We will use [multilayered architecture](https://en.wikipedia.org/wiki/Multitier_architecture) - [Next.js](https://nextjs.org/) and React on the frontend and Express REST API on the backend.  
 The knowledge project should be [SEO](https://en.wikipedia.org/wiki/Search_engine_optimization)-friendly as much as possible. When users search specific keywords in popular search engines like Google, they should get our website page as a result, just like we get Wikipedia links in all search results. This goal will be impossible to achieve with a simple React SPA. Google can't scrape SPAs well. So we need [Server Side Rendering](https://blog.logrocket.com/why-you-should-render-react-on-the-server-side-a50507163b79/) and the best solution for this issue nowadays is Next.js. 
 
