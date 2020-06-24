@@ -17,7 +17,8 @@ We will use popular React technologies:
 * [Axios](https://github.com/axios/axios) for communication with back end
 * [Notistack](https://www.npmjs.com/package/notistack) for notifications.
 * Make sure to use virtualization for long lists(like news feed) not to overload page with a lot of DOM elements.
-* Use memoization where really needed (React.memo, PureComponent, useMemo, useCallback...).
+* Use memoization where really needed (React.memo, PureComponent, useMemo, useCallback...),
+* Include CRM and CMS integration.
 
 ## Back end
 
@@ -28,7 +29,8 @@ We will use popular React technologies:
 * [Sendgrid](https://sendgrid.com/) to send emails.
 * Follow all the industry standards for security (like not saving passwords but "salting" and hashing it with [bcryptjs](https://www.npmjs.com/package/bcryptjs)).
 * We will store image files in [AWS S3](https://aws.amazon.com/s3/)  
-  
+* Include CRM and CMS integration.
+
 ## Mobile Application
 
 We are going to have one code base for iOS and Android not to spend too much resources. [React Native](https://reactnative.dev/) is the best choice to build such cross-platform mobile apps.
